@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2>Devi's Recipe</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h1>Discover Delicious Recipes</h1>
+
+        <p>
+            Explore simple and tasty recipes
+            made with love.
+        </p>
+
+        <a href="#recipes" class="btn">Explore Recipes</a>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="recipes" id="recipes">
+
+        <h2>Our Favourite Recipes</h2>
+
+        <p>Find your favourite dish and enjoy cooking!</p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your favourite recipe..."
+        >
+
+        <div class="categories">
+            <button onclick="filterRecipes('all')">All</button>
+            <button onclick="filterRecipes('Breakfast')">Breakfast</button>
+            <button onclick="filterRecipes('Lunch')">Lunch</button>
+            <button onclick="filterRecipes('Snacks')">Snacks</button>
+            <button onclick="filterRecipes('Dessert')">Dessert</button>
+        </div>
+
+        <div class="recipe-container">
+
+            <div class="recipe-card" data-category="Dessert">
+                <img src="img/cake.jfif" alt="chocolate cake">
+                <h3>chocolate cake</h3>
+                <p>soft , moist and delicious chocolate cake </p>
+                <button onclick="showRecipe('chocolate cake')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="lunch">
+                <img src="img/biryani.jfif" alt="veg biryani">
+                <h3>Veg biryani</h3>
+                <p>Delicious aromatic rice cooked with fresh vegetables and spices</p>
+                <button onclick="showRecipe('Veg biryani')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Lunch">
+                <img src="img/k.jfif" alt="Paneer Masala">
+                <h3>Paneer Masala</h3>
+                <p>A creamy and flavourful Indian dish.</p>
+                <button onclick="showRecipe('Paneer  Masala')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="">
+                <img src="img/c.jfif" alt="Chocolate milkshake">
+                <h3>Chocolate milkshake</h3>
+                <p>rich and creamy chocolate milkshake ,perfect fora refreshing treat.</p>
+                <button onclick="showRecipe('Chocolate milkshake')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Snacks">
+                <img src="img/samosa.jfif" alt="Samosa">
+                <h3>Samosa</h3>
+                <p>Crispy and tasty Indian snack.</p>
+                <button onclick="showRecipe('Samosa')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Snacks">
+                <img src="img/Sandwich.jfif" alt="Sandwich">
+                <h3>Veg Sandwich</h3>
+                <p>Fresh and easy vegetable sandwich.</p>
+                <button onclick="showRecipe('Veg Sandwich')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Dessert">
+                <img src="img/rasgulla.jfif" alt="rasgulla">
+                <h3>Rasgulla</h3>
+                 <p>soft and spongy bengali sweet dipped n delicious sugar syrup</p>
+                <button onclick="showRecipe('Rasgulla')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Lunch">
+                <img src="img/s.jfif" alt="Schezwan fried rice">
+                <h3>Schezwan fried rice</h3>
+                <p>spicy and flavourful fried rice tossed with fresh vegetables and shezwan sauce.</p>
+                <button onclick="showRecipe('Schezwan fried rice')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Snacks">
+                <img src="img/v.png" alt="Dahi vada">
+                <h3>Dahi vada</h3>
+                <p>soft lentil dumplings topped with creamy yogurt and sweet chutneys.</p>
+                <button onclick="showRecipe('Dahi vada')">View Recipe</button>
+            </div>
+
+            <div class="recipe-card" data-category="Snacks">
+                <img src="img/Kachori.jfif" alt="Kachori">
+                <h3>Kachori</h3>
+                <p>crispy and delicious indian snack filled with a spicy and flavourful stuffing </p>
+                <button onclick="showRecipe('Kachori')">View Recipe</button>
+            </div>
+
+        </div>
+
+        <div id="recipeDetails" class="recipe-details"></div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Devi's Recipe</h2>
+
+        <p>
+            Welcome to Devi's Recipe!
+            This website is created to share simple,
+            delicious and easy-to-make recipes.
+            Discover new dishes and enjoy cooking.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Thank you for visiting Devi's Recipe!</p>
+        <p>Email: devangi@gmail.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Devi's Recipe | Made with Love</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
